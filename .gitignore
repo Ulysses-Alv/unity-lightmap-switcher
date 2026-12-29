@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.tmp
+artifacts/
+build/
+node_modules/
